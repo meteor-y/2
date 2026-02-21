@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head> 
+<meta charset="utf-8"> 
+<title>菜鸟教程(runoob.com)</title> 
+<style> 
+    ul{ list-style-type : none;
+    margin :0;
+    padding:0;
+    width: 25%;
+    height: 100%; /* 全屏高度 */
+    position: fixed; 
+    border:1px solid #c64e4e;
+    overflow: auto; /* 如果导航栏选项多，允许滚动 */
+    background-color: #f2f2f2;
+    }
+    li {
+       text-align : center;
+        background: yellowgreen;
+        border-bottom: 1px solid #555;
+    }
+    li:last-child{
+        border-bottom:none;
+    }
+    li a {
+    display: block;
+    color: #000;
+    padding: 8px 16px;
+    text-decoration: none;
+   }
+    li a:hover {
+        background-color : green;
+        color :white;
+    }
+</style>
+</head>
+<body>
+<ul>
+<li><a href="#home">主页</a></li> <!-- 链接通向描点 -->
+<li><a href="#news">新闻</a></li>
+<li><a href="#contact">联系</a></li>
+<li><a href="#about">关于</a></li>
+</ul>
+
+<p>注意：这里我们用 href="#"作为测试连接。但在一个真正的 web 站点上需要真实的 url。</p>
+
+</body>
+</html>
